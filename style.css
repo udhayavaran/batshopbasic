@@ -1,0 +1,146 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 0;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+ul{
+    list-style: none;
+    padding: 0;
+}
+.main-header{
+    background-color: #004d40;
+    color: white;
+    padding: 15px 5%;
+    display: flex; 
+    justify-content: space-between;
+    align-items: center;
+    height: 60px;
+}
+.placeholder{
+    width: 250px;
+}
+.logo {
+    text-align: center;
+
+}
+.main-nav {
+    width: 250px;
+    text-align: right;
+}
+.main-nav ul{
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+}
+.main-nav a:hover{
+    color: #ffcc00;
+}
+.hero-section{
+    background: #00897b;
+    color: white;
+    padding: 100px 5%;
+    text-align: center;
+}
+.hero-section h2{
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+.hero-section p{
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+.cta-button{
+    background-color: #ffcc00;
+    color: #333;
+    padding: 12px 30px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    transition-duration: 0.3s;
+}
+.cta-button:hover {
+    background-color: #e6b800; 
+}
+.feature-section{
+    padding: 50px 5%;
+    text-align: center;
+}
+.features-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+.feature-box{
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    width: 30%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.feature-box h4 {
+    color: #004d40;
+    margin-top: 0;
+}
+.main-footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 15px 5%;
+    margin-top: 40px;
+}
+/* 7. Product List Page Styles (For bats.html) */
+
+.product-page h2 {
+    text-align: center;
+    color: #004d40;
+    padding: 20px 0;
+    margin-top: 20px;
+}
+
+.bat-list-container {
+    /* We use CSS Grid for a clean, responsive layout */
+    display: grid;
+    /* This creates 3 columns of equal size (1fr), but you can change 3 to 2, 4, etc. */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; /* Space between the grid items (the bat cards) */
+    padding: 0 5%;
+    max-width: 1200px; /* Max width for the whole grid to look clean */
+    margin: 0 auto; /* Centers the whole grid container horizontally */
+}
+
+.product-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s; /* Smooth hover effect */
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Lift the card slightly on hover */
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+.bat-image {
+    width: 100%; /* Image takes full width of the card */
+    max-height: 200px; /* Keep the image size uniform */
+    object-fit: contain; /* Ensures the image fits without cropping */
+    margin-bottom: 15px;
+}
+
+.price {
+    font-size: 1.5em;
+    color: #cc0000; /* Red for price to stand out */
+    font-weight: bold;
+    margin: 10px 0;
+}
